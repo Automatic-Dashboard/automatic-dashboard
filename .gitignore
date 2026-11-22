@@ -9,7 +9,6 @@ __pycache__/
 .venv/
 .ruff_cache/
 .pytest_cache/
-
 # Environnement d'essai : données produites par Home Assistant, jamais versionnées
 dev/.secrets/
 dev/**/config/.storage/
