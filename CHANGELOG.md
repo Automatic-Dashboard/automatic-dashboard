@@ -1,7 +1,7 @@
 # Journal des versions
 
 Les numéros suivent ceux de Home Assistant : l'année, le mois, puis les corrections (2026.12.0, 2026.12.1…). Chaque version est publiée comme une release GitHub, avec ces notes en français et en anglais.
-
+ 
 ## 2026.12.4
 
 Les leçons d'une première vraie maison : plus de 400 entités, des caméras, des estimations PowerCalc, un pont hors ligne.
