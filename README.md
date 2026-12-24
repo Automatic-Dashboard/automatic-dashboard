@@ -1,5 +1,5 @@
 # Automatic Dashboard
-
+ 
 [![Vérifier](https://github.com/Automatic-Dashboard/automatic-dashboard/actions/workflows/verifier.yml/badge.svg)](https://github.com/Automatic-Dashboard/automatic-dashboard/actions/workflows/verifier.yml)
 [![Release](https://img.shields.io/github/v/release/Automatic-Dashboard/automatic-dashboard?label=version)](https://github.com/Automatic-Dashboard/automatic-dashboard/releases/latest)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
